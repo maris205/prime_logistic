@@ -2,7 +2,7 @@
 
 This repository contains the full set of Jupyter notebooks used to generate every quantitative figure in the paper:
 
-> Liang Wang. **The Emergence of Prime Distribution from Low-Dimensional Deterministic Chaos.** *Research in Mathematics (in review)*, 2026 (Ms. No. 263595999).
+> Wang, L. (2026). The emergence of prime distribution from low-dimensional deterministic chaos. Research in Mathematics, 13(1). https://doi.org/10.1080/27684830.2026.2684334.
 
 Each notebook is self-contained: just open it (locally or in **Google Colab**, see badges below) and run all cells. The notebooks reproduce the exact figures shown in the paper.
 
