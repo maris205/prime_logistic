@@ -93,9 +93,9 @@ If you use this code, please cite:
 @article{wang2026emergence_prime_chaos,
   title   = {The Emergence of Prime Distribution from Low-Dimensional Deterministic Chaos},
   author  = {Wang, Liang},
-  journal = {Research in Mathematics (in review)},
+  journal = {Research in Mathematics,13(1)},
   year    = {2026},
-  note    = {Manuscript ID 263595999, under review}
+  doi = {https://doi.org/10.1080/27684830.2026.2684334}
 }
 ```
 
